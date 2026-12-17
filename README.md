@@ -38,18 +38,27 @@ Los comandos corresponden a las claves del bloque "scripts" del package.json (aj
 🗂 Estructura del proyecto
 
 ├── src/
+
 │   ├── components/landing/    # Componentes de cada sección de la landing
+
 │   │   └── StaffPanel.tsx     # Panel "Personal" (lista, editar, borrar, reiniciar)
+
 │   ├── lib/
+
 │   │   └── contacts.ts        # Datos de ejemplo (semilla), guardado y reglas de contacto
+
 │   ├── styles.css             # Tokens de color en oklch (paleta del sitio)
+
 │   └── routes/                # Rutas (TanStack Start), la landing vive en /
+
 └── ...                        # Tests, configuración (Vite, Tailwind, etc.)
+
 Tecnologías: TanStack Start, React, TypeScript, Tailwind CSS, shadcn/ui (diálogos), zod (validación), Vitest (pruebas).
 
 📄 Página y secciones
 
 Una sola página (/) con estas secciones, en orden:
+
     1. Portada — título "Café Bosque" sobre una foto de Unsplash, con un acceso discreto "Personal" al panel.
     2. Productos — carta con precios en CLP (IVA del 19 % incluido) en tres grupos: cafés, bollería y desayunos/meriendas.
     3. Ubicación — dirección ficticia (Calle Almirante Montt 248, Cerro Alegre, Valparaíso), horario, teléfono, aforo (50 sentados + 10 de pie) y mapa de OpenStreetMap incrustado con botones "Ampliar mapa" (pantalla completa) y cierre.
@@ -59,11 +68,17 @@ Una sola página (/) con estas secciones, en orden:
 Validaciones del formulario
 
 Campo	          Regla
+
 Nombre	        Solo letras (con tildes, ñ y espacios), máx. 100 caracteres, obligatorio
+
 Apellidos	      Solo letras (con tildes, ñ y espacios), máx. 200 caracteres, obligatorio
+
 Email	          Formato usuario@dominio.ext (.com, .net, .org, .cl…), obligatorio
+
 Teléfono	      Solo números, opcional
+
 Comentarios	    Obligatorio
+
     • Si se escribe un carácter no válido, no se acepta y aparece un pop-up explicando el formato correcto de ese campo.
     • Al enviar con errores, se marcan los campos con mensajes; si es correcto, se guarda y se muestra confirmación.
     • No se permiten mensajes duplicados (mismo email + mismo comentario).
@@ -73,6 +88,7 @@ Comentarios	    Obligatorio
 Se abre desde el enlace "Personal" de la portada y muestra directamente la lista de mensajes guardados en ese navegador (sin contraseña, ver Decisiones).
 
 Desde el panel puedes:
+
     • Ver todos los mensajes (nombre y apellidos, email, teléfono, comentario y fecha), con estado vacío si no hay ninguno.
     • Editar cualquier mensaje.
     • Borrar cualquier mensaje.
@@ -84,6 +100,7 @@ Desde el panel puedes:
 La base de datos está simulada. No hay backend ni servicios externos: los mensajes del formulario se guardan en el localStorage del navegador, bajo la clave cafe-bosque-contactos.
 
 Consecuencias prácticas:
+
     • Cada navegador ve solo sus propios datos. Los mensajes enviados desde Chrome no aparecen en Firefox, ni en otro dispositivo, ni para otros usuarios.
     • Al recargar la página, los mensajes persisten.
     • Si borras los datos del sitio (ajustes del navegador → borrar datos de sitios web) o abres en modo incógnito, empiezas de cero y los 5 mensajes de ejemplo se vuelven a cargar automáticamente.
@@ -92,6 +109,7 @@ Consecuencias prácticas:
 Datos de ejemplo
 
 El proyecto incluye 5 mensajes de ejemplo variados (diferentes nombres, emails y comentarios). Se cargan automáticamente la primera vez que se usa el sitio en un navegador, para que el panel Personal no aparezca vacío.
+
 Esto no era un requisito: el cliente pidió un formulario que enviara mensajes. Cargar ejemplos fue una decisión de diseño para que la demo se vea con datos desde el primer momento. Como los mensajes se pueden borrar uno a uno, el botón "Reiniciar datos de ejemplo" del panel permite recuperar los 5 mensajes originales en cualquier momento.
 
 🧪 Pruebas
