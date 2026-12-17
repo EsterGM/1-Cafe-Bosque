@@ -13,18 +13,25 @@ Requisitos
 Instalación y arranque en local:
 
 # 1. Clonar el repositorio
+
 git clone <URL-del-repositorio>
 cd <carpeta-del-proyecto>
 
 # 2. Instalar dependencias
+
 npm install
 
 # 3. Arrancar el servidor de desarrollo
+
 npm run dev
+
 Abre la URL que indique la terminal al arrancar.
+
 Build de producción
+
 npm run build     # compilar para producción
 npm start         # servir la versión compilada
+
 Los comandos corresponden a las claves del bloque "scripts" del package.json (ajústalas si difieren).
 
 🗂 Estructura del proyecto
@@ -39,6 +46,7 @@ Los comandos corresponden a las claves del bloque "scripts" del package.json (aj
 Tecnologías: TanStack Start, React, TypeScript, Tailwind CSS, shadcn/ui (diálogos), zod (validación), Vitest (pruebas).
 
 📄 Página y secciones
+
 Una sola página (/) con estas secciones, en orden:
     1. Portada — título "Café Bosque" sobre una foto de Unsplash, con un acceso discreto "Personal" al panel.
     2. Productos — carta con precios en CLP (IVA del 19 % incluido) en tres grupos: cafés, bollería y desayunos/meriendas.
