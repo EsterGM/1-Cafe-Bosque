@@ -6,6 +6,7 @@ Vista previa: https://bosque-messages-map.lovable.app/
 🚀 Cómo empezar
 
 Requisitos
+
     • Node.js 20 o superior y npm (se recomienda instalar Node con nvm):
       nvm install --lts
 
