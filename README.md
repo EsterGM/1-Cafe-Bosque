@@ -36,6 +36,7 @@ npm start         # servir la versión compilada
 Los comandos corresponden a las claves del bloque "scripts" del package.json (ajústalas si difieren).
 
 🗂 Estructura del proyecto
+
 ├── src/
 │   ├── components/landing/    # Componentes de cada sección de la landing
 │   │   └── StaffPanel.tsx     # Panel "Personal" (lista, editar, borrar, reiniciar)
@@ -70,6 +71,7 @@ Comentarios	    Obligatorio
 👥 Panel "Personal"
 
 Se abre desde el enlace "Personal" de la portada y muestra directamente la lista de mensajes guardados en ese navegador (sin contraseña, ver Decisiones).
+
 Desde el panel puedes:
     • Ver todos los mensajes (nombre y apellidos, email, teléfono, comentario y fecha), con estado vacío si no hay ninguno.
     • Editar cualquier mensaje.
@@ -80,12 +82,15 @@ Desde el panel puedes:
 💾 Qué está simulado
 
 La base de datos está simulada. No hay backend ni servicios externos: los mensajes del formulario se guardan en el localStorage del navegador, bajo la clave cafe-bosque-contactos.
+
 Consecuencias prácticas:
     • Cada navegador ve solo sus propios datos. Los mensajes enviados desde Chrome no aparecen en Firefox, ni en otro dispositivo, ni para otros usuarios.
     • Al recargar la página, los mensajes persisten.
     • Si borras los datos del sitio (ajustes del navegador → borrar datos de sitios web) o abres en modo incógnito, empiezas de cero y los 5 mensajes de ejemplo se vuelven a cargar automáticamente.
     • Nadie recibe los mensajes por correo ni se comparten entre dispositivos: es una demostración del flujo completo formulario → bandeja de entrada, no un sistema real de contacto.
+
 Datos de ejemplo
+
 El proyecto incluye 5 mensajes de ejemplo variados (diferentes nombres, emails y comentarios). Se cargan automáticamente la primera vez que se usa el sitio en un navegador, para que el panel Personal no aparezca vacío.
 Esto no era un requisito: el cliente pidió un formulario que enviara mensajes. Cargar ejemplos fue una decisión de diseño para que la demo se vea con datos desde el primer momento. Como los mensajes se pueden borrar uno a uno, el botón "Reiniciar datos de ejemplo" del panel permite recuperar los 5 mensajes originales en cualquier momento.
 
