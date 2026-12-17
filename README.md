@@ -4,6 +4,7 @@ Sitio de práctica: todos los datos (nombre, dirección, teléfono, precios y me
 Vista previa: https://bosque-messages-map.lovable.app/
 
 🚀 Cómo empezar
+
 Requisitos
     • Node.js 20 o superior y npm (se recomienda instalar Node con nvm):
       nvm install --lts
