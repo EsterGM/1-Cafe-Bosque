@@ -1,4 +1,5 @@
 Café Bosque ☕🌲
+
 Landing page de una cafetería ficticia en Cerro Alegre, Valparaíso, Chile. 
 Sitio de práctica: todos los datos (nombre, dirección, teléfono, precios y mensajes de ejemplo) son inventados.
 Vista previa: https://bosque-messages-map.lovable.app/
